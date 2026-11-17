@@ -6,16 +6,16 @@ namespace WestWorld.Data.Entities;
 public class OrderItem
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
-    public int OrderId { get; set; }
+    public string OrderId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(OrderId))]
     public Order Order { get; set; } = null!;
 
     [Required]
-    public int ProductVariantId { get; set; }
+    public string ProductVariantId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(ProductVariantId))]
     public ProductVariant ProductVariant { get; set; } = null!;

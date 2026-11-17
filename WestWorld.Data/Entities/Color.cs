@@ -5,7 +5,7 @@ namespace WestWorld.Data.Entities;
 public class Color
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
     [MaxLength(50)]

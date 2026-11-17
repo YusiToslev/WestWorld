@@ -6,7 +6,7 @@ namespace WestWorld.Data.Entities;
 public class CartItem
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
     public string UserId { get; set; } = string.Empty;
@@ -15,7 +15,7 @@ public class CartItem
     public ApplicationUser User { get; set; } = null!;
 
     [Required]
-    public int ProductVariantId { get; set; }
+    public string ProductVariantId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(ProductVariantId))]
     public ProductVariant ProductVariant { get; set; } = null!;

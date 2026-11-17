@@ -6,7 +6,7 @@ namespace WestWorld.Data.Entities;
 public class Favorite
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
     public string UserId { get; set; } = string.Empty;
@@ -15,7 +15,7 @@ public class Favorite
     public ApplicationUser User { get; set; } = null!;
 
     [Required]
-    public int ProductId { get; set; }
+    public string ProductId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(ProductId))]
     public Product Product { get; set; } = null!;

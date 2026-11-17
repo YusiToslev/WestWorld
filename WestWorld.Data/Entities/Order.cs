@@ -6,7 +6,7 @@ namespace WestWorld.Data.Entities;
 public class Order
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
     public string UserId { get; set; } = string.Empty;
@@ -15,12 +15,12 @@ public class Order
     public ApplicationUser User { get; set; } = null!;
 
     [Required]
-    public int ShippingAddressId { get; set; }
+    public string ShippingAddressId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(ShippingAddressId))]
     public Address ShippingAddress { get; set; } = null!;
 
-    public int? PromoCodeId { get; set; }
+    public string? PromoCodeId { get; set; }
 
     [ForeignKey(nameof(PromoCodeId))]
     public PromoCode? PromoCode { get; set; }

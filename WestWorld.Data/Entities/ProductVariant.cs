@@ -6,22 +6,22 @@ namespace WestWorld.Data.Entities;
 public class ProductVariant
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
-    public int ProductId { get; set; }
+    public string ProductId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(ProductId))]
     public Product Product { get; set; } = null!;
 
     [Required]
-    public int SizeId { get; set; }
+    public string SizeId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(SizeId))]
     public Size Size { get; set; } = null!;
 
     [Required]
-    public int ColorId { get; set; }
+    public string ColorId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(ColorId))]
     public Color Color { get; set; } = null!;

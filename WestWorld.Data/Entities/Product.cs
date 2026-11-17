@@ -6,7 +6,7 @@ namespace WestWorld.Data.Entities;
 public class Product
 {
     [Key]
-    public int Id { get; set; }
+    public string Id { get; set; } = Guid.NewGuid().ToString();
 
     [Required]
     [MaxLength(150)]
@@ -26,7 +26,7 @@ public class Product
     public string ImageUrl { get; set; } = string.Empty;
 
     [Required]
-    public int CategoryId { get; set; }
+    public string CategoryId { get; set; } = string.Empty;
 
     [ForeignKey(nameof(CategoryId))]
     public Category Category { get; set; } = null!;
