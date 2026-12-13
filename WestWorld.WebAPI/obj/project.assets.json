@@ -1126,7 +1126,10 @@
         },
         "runtime": {
           "bin/placeholder/WestWorld.Core.dll": {}
-        }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
       },
       "WestWorld.Data/1.0.0": {
         "type": "project",
