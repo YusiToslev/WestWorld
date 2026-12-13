@@ -7,7 +7,6 @@ C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\obj\Debug\net10.0\WestWorld.WebA
 C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\obj\Debug\net10.0\WestWorld.WebAPI.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\obj\Debug\net10.0\WestWorld.WebAPI.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\obj\Debug\net10.0\WestWorld.WebAPI.sourcelink.json
-C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\bin\Debug\net10.0\appsettings.Development.json
 C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\bin\Debug\net10.0\appsettings.json
 C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\bin\Debug\net10.0\WestWorld.WebAPI.staticwebassets.endpoints.json
 C:\Users\SUS\Desktop\WestWorld\WestWorld.WebAPI\bin\Debug\net10.0\WestWorld.WebAPI.exe

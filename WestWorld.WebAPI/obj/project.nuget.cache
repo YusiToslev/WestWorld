@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "2iweYRZRk0Q=",
+  "dgSpecHash": "mXlcsmTBljY=",
   "success": true,
   "projectFilePath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
   "expectedPackageFiles": [
@@ -56,6 +56,18 @@
     "C:\\Users\\SUS\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.11\\system.security.cryptography.protecteddata.9.0.11.nupkg.sha512"
   ],
   "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "El paquete \"Microsoft.AspNetCore.Identity.EntityFrameworkCore\" 10.0.14 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "projectPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
+      "libraryId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
     {
       "code": "NU1902",
       "level": "Warning",
