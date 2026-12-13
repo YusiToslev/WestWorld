@@ -6,11 +6,11 @@ namespace WestWorld.Data.Entities;
 public class ApplicationUser : IdentityUser
 {
     [Required]
-    [MaxLength(50)]
+    [MaxLength(250)]
     public string FirstName { get; set; } = string.Empty;
 
     [Required]
-    [MaxLength(50)]
+    [MaxLength(250)]
     public string LastName { get; set; } = string.Empty;
 
     public ICollection<Address> Addresses { get; set; } = new List<Address>();
