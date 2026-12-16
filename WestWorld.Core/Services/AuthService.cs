@@ -138,7 +138,6 @@ public class AuthService : IAuthService
                 changeResult.Errors.Select(e => e.Description));
         }
 
-        // Refresh the cookie so the current session stays valid after the security stamp changes
         await _signInManager.RefreshSignInAsync(user);
     }
 
