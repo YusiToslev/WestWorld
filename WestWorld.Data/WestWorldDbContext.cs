@@ -39,7 +39,6 @@ public class WestWorldDbContext : IdentityDbContext<ApplicationUser>
             .HasForeignKey(oi => oi.ProductVariantId)
             .OnDelete(DeleteBehavior.Restrict);
 
-        // Unique constraints
         builder.Entity<ProductVariant>()
             .HasIndex(pv => pv.Sku)
             .IsUnique();
