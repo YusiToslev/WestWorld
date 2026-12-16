@@ -62,6 +62,7 @@ builder.Services.AddCors(options =>
 
 // 5. Application Services
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IUserService, UserService>();
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
