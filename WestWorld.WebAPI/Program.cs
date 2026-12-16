@@ -5,6 +5,7 @@ using WestWorld.Core.Services.Interfaces;
 using WestWorld.Data;
 using WestWorld.Data.Entities;
 using WestWorld.WebAPI.Middleware;
+using WestWorld.Data.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -63,6 +64,12 @@ builder.Services.AddCors(options =>
 // 5. Application Services
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
+builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<ICategoryService, CategoryService>();
+builder.Services.AddScoped<ISizeService, SizeService>();
+builder.Services.AddScoped<IColorService, ColorService>();
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
