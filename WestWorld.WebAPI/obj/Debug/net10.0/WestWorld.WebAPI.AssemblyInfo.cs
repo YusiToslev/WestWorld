@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WestWorld.WebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5209a6063bcc39d4e77faab7d106238544b3c138")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ee496955ce91a25d8a4bb95d34c105b10c6bf79")]
 [assembly: System.Reflection.AssemblyProductAttribute("WestWorld.WebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WestWorld.WebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
