@@ -1,4 +1,4 @@
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
 export default function Navbar() {
@@ -10,39 +10,73 @@ export default function Navbar() {
     navigate('/login');
   };
 
-  return (
-    <nav className="navbar">
-      <div className="nav-left">
-        <Link to="/" className="brand">WestWorld</Link>
-        <Link to="/">Catalog</Link>
-        {user && (
-          <>
-            <Link to="/favorites">Favorites</Link>
-            <Link to="/cart">Cart</Link>
-            <Link to="/orders">My Orders</Link>
-            <Link to="/profile">Profile</Link>
-          </>
-        )}
-        {isStaff && <Link to="/admin">Management</Link>}
-      </div>
+  const navLinkClass = ({ isActive }: { isActive: boolean }) =>
+    `rounded px-2.5 py-1 text-sm font-medium ${
+      isActive ? 'bg-gray-900 text-white' : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
+    }`;
 
-      <div className="nav-right">
-        {user ? (
-          <>
-            <span className="user-badge">
-              {user.fullName} ({user.role})
-            </span>
-            <button onClick={handleLogout} className="btn-secondary">
-              Logout
-            </button>
-          </>
-        ) : (
-          <>
-            <Link to="/login">Login</Link>
-            <Link to="/register">Register</Link>
-          </>
-        )}
+  return (
+    <header className="border-b border-gray-200 bg-white">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <Link to="/" className="mr-3 text-lg font-bold text-gray-900">
+            WestWorld
+          </Link>
+          <NavLink to="/" end className={navLinkClass}>
+            Catalog
+          </NavLink>
+          {user && (
+            <>
+              <NavLink to="/favorites" className={navLinkClass}>
+                Favorites
+              </NavLink>
+              <NavLink to="/cart" className={navLinkClass}>
+                Cart
+              </NavLink>
+              <NavLink to="/orders" className={navLinkClass}>
+                My Orders
+              </NavLink>
+              <NavLink to="/profile" className={navLinkClass}>
+                Profile
+              </NavLink>
+            </>
+          )}
+          {isStaff && (
+            <NavLink to="/admin" className={navLinkClass}>
+              Management
+            </NavLink>
+          )}
+        </div>
+
+        <div className="flex items-center gap-3 text-sm">
+          {user ? (
+            <>
+              <span className="text-gray-600">
+                {user.fullName} <span className="text-xs text-gray-400">({user.role})</span>
+              </span>
+              <button
+                type="button"
+                onClick={() => void handleLogout()}
+                className="cursor-pointer rounded border border-gray-300 bg-white px-3 py-1 font-medium text-gray-700 hover:bg-gray-100"
+              >
+                Logout
+              </button>
+            </>
+          ) : (
+            <>
+              <NavLink to="/login" className={navLinkClass}>
+                Login
+              </NavLink>
+              <NavLink
+                to="/register"
+                className="rounded bg-gray-900 px-3 py-1 font-medium text-white hover:bg-gray-800"
+              >
+                Register
+              </NavLink>
+            </>
+          )}
+        </div>
       </div>
-    </nav>
+    </header>
   );
 }

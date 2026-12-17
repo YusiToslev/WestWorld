@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WestWorld.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2d27abb0f5524de521c1ecf01a4cc6ab773dd67c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10b58565a795fd2d7f6dd0cb252a57794845b6dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("WestWorld.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WestWorld.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
