@@ -23,7 +23,7 @@ export interface ManagedUser {
   email: string;
   phoneNumber: string;
   role: UserRole;
-  isLocked: boolean;
+  isLockedOut: boolean;
 }
 
 export interface CreateUserInput {

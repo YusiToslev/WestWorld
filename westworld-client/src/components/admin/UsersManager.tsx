@@ -83,12 +83,14 @@ export default function UsersManager() {
     setNotice('');
     setBusyId(target.id);
     try {
-      const updated = await api.put<ManagedUser>(`/users/${target.id}/lock`, {
-        lockAccount: !target.isLocked,
-      });
+      const endpoint = target.isLockedOut
+        ? `/users/${target.id}/unlock`
+        : `/users/${target.id}/lock`;
+
+      const updated = await api.put<ManagedUser>(endpoint);
       setUsers((prev) => prev.map((u) => (u.id === target.id ? updated : u)));
       setNotice(
-        updated.isLocked
+        updated.isLockedOut
           ? `Locked account ${updated.email}.`
           : `Unlocked account ${updated.email}.`
       );
@@ -228,12 +230,12 @@ export default function UsersManager() {
                       <td className="px-4 py-3">
                         <span
                           className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
-                            u.isLocked
+                            u.isLockedOut
                               ? 'bg-red-100 text-red-800'
                               : 'bg-emerald-100 text-emerald-800'
                           }`}
                         >
-                          {u.isLocked ? 'Locked' : 'Active'}
+                          {u.isLockedOut ? 'Locked' : 'Active'}
                         </span>
                       </td>
                       <td className="px-4 py-3 text-right">
@@ -242,12 +244,12 @@ export default function UsersManager() {
                           disabled={isSelf || busyId === u.id}
                           onClick={() => void handleToggleLock(u)}
                           className={`cursor-pointer rounded border px-2.5 py-1 text-xs font-semibold disabled:cursor-not-allowed disabled:opacity-45 ${
-                            u.isLocked
+                            u.isLockedOut
                               ? 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
                               : 'border-red-200 bg-red-50 text-red-700 hover:bg-red-100'
                           }`}
                         >
-                          {u.isLocked ? 'Unlock' : 'Lock'}
+                          {u.isLockedOut ? 'Unlock' : 'Lock'}
                         </button>
                       </td>
                     </tr>
