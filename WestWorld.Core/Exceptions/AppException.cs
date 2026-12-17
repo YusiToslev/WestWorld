@@ -25,5 +25,5 @@ public class ForbiddenException(string message)
 public class NotFoundException(string message)
     : AppException(message, 404);
 
-public class ConflictException(string message)
-    : AppException(message, 409);
+public class ConflictException(string message, IEnumerable<string>? errors = null)
+    : AppException(message, 409, errors);
