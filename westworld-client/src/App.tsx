@@ -6,6 +6,10 @@ import CatalogPage from './pages/CatalogPage';
 import ProductDetailPage from './pages/ProductDetailPage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
+import FavoritesPage from './pages/FavoritesPage';
+import CartPage from './pages/CartPage';
+import OrdersPage from './pages/OrdersPage';
+import ProfilePage from './pages/ProfilePage';
 
 function Placeholder({ title }: { title: string }) {
   return (
@@ -32,7 +36,7 @@ export default function App() {
               path="/favorites"
               element={
                 <ProtectedRoute>
-                  <Placeholder title="Favorites" />
+                  <FavoritesPage />
                 </ProtectedRoute>
               }
             />
@@ -40,7 +44,7 @@ export default function App() {
               path="/cart"
               element={
                 <ProtectedRoute>
-                  <Placeholder title="Shopping Cart" />
+                  <CartPage />
                 </ProtectedRoute>
               }
             />
@@ -48,7 +52,7 @@ export default function App() {
               path="/orders"
               element={
                 <ProtectedRoute>
-                  <Placeholder title="My Orders" />
+                  <OrdersPage />
                 </ProtectedRoute>
               }
             />
@@ -56,7 +60,7 @@ export default function App() {
               path="/profile"
               element={
                 <ProtectedRoute>
-                  <Placeholder title="Profile & Addresses" />
+                  <ProfilePage />
                 </ProtectedRoute>
               }
             />
