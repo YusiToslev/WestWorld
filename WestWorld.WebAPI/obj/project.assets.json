@@ -3253,11 +3253,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
+      "projectUniqueName": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
       "projectName": "WestWorld.WebAPI",
-      "projectPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
+      "projectPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.WebAPI\\WestWorld.WebAPI.csproj",
       "packagesPath": "C:\\Users\\SUS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.WebAPI\\obj\\",
+      "outputPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.WebAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\SUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -3273,8 +3273,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj": {
-              "projectPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj"
+            "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj": {
+              "projectPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj"
             }
           }
         }

@@ -3111,11 +3111,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Tests\\WestWorld.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Tests\\WestWorld.Tests.csproj",
       "projectName": "WestWorld.Tests",
-      "projectPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Tests\\WestWorld.Tests.csproj",
+      "projectPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Tests\\WestWorld.Tests.csproj",
       "packagesPath": "C:\\Users\\SUS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Tests\\obj\\",
+      "outputPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\SUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -3131,11 +3131,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj": {
-              "projectPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj"
+            "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj": {
+              "projectPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Core\\WestWorld.Core.csproj"
             },
-            "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Data\\WestWorld.Data.csproj": {
-              "projectPath": "C:\\Users\\SUS\\Desktop\\WestWorld\\WestWorld.Data\\WestWorld.Data.csproj"
+            "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Data\\WestWorld.Data.csproj": {
+              "projectPath": "C:\\Users\\SUS\\Desktop\\‎\\WestWorld\\WestWorld.Data\\WestWorld.Data.csproj"
             }
           }
         }

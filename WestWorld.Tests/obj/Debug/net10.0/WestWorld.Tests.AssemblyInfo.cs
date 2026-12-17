@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WestWorld.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68f53c498b9b84dde4f329d1c97383260cc5d0af")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4665484541a94479c070a92e188181418539ea95")]
 [assembly: System.Reflection.AssemblyProductAttribute("WestWorld.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WestWorld.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
